@@ -12,4 +12,4 @@ Snapshot of release plan
 
 - pdf-segmenter(supervised approach of identifying sections, bibliography data, cross ref)
 - published date( semi-supervised approach for identifying published date, unsupervised approach for identifying published date of articles)
--word-root-finder (apache release)
+- word-root-finder (apache license release)
