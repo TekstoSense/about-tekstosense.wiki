@@ -1,4 +1,4 @@
-# Current and Next Release Plan
+## Current and Next Release Plan
 
 Snapshot of release plan
 
