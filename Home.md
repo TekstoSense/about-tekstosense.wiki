@@ -1,7 +1,6 @@
 ## TekstoSense Wiki
   - [Roadmap](#roadmap)
   - [Release Process](/TekstoSense/about-tekstosense/wiki/Release-Process)
-  - [Release Managers](/TekstoSense/about-tekstosense/wiki/Release-Managers)
 
 ## Roadmap
 
